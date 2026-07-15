@@ -88,7 +88,7 @@ Goal:
 
 <p align="center">
 
-<a href="https://linkedin.com/in/YOUR_LINKEDIN">
+<a href="https://www.linkedin.com/in/akash-magudeeswaran-357763336/">
 <img src="https://skillicons.dev/icons?i=linkedin"/>
 </a>
 
@@ -96,7 +96,7 @@ Goal:
 <img src="https://skillicons.dev/icons?i=gmail"/>
 </a>
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/Akashmagudeeswaran">
 <img src="https://skillicons.dev/icons?i=github"/>
 </a>
 
