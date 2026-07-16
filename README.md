@@ -8,13 +8,6 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=30&duration=3500&pause=800&center=true&vCenter=true&width=900&color=00E5FF&lines=Java+Full+Stack+Developer;Spring+Boot+Developer;React+%2B+TypeScript;MySQL+Database+Developer;AI+%26+IoT+Explorer;Open+Source+Learner;Always+Building+Something+New+🚀"/>
 </p>
 
-<!-- Profile Views -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile+Views&color=00E5FF&style=for-the-badge"/>
-  <img src="https://img.shields.io/github/followers/YOUR_USERNAME?style=for-the-badge&color=blue"/>
-  <img src="https://img.shields.io/github/stars/YOUR_USERNAME?style=for-the-badge&color=yellow"/>
-</p>
-
 ---
 
 # 💫 About Me
