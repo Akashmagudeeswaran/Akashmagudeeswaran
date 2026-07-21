@@ -143,7 +143,7 @@ akashmagu12@gmail.com
 
 GitHub
 
-github.com/Akashmagudeeswaran
+https://github.com/Akashmagudeeswaran
 
 ---
 
