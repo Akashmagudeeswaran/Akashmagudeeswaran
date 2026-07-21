@@ -1,116 +1,150 @@
-<!-- Animated Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0f2027,50:2c5364,100:00E5FF&text=Hi%20👋,%20I'm%20Akash&fontColor=ffffff&fontSize=55&animation=fadeIn&fontAlignY=38&desc=Java%20Full%20Stack%20Developer%20|%20AI%20Enthusiast%20|%20Problem%20Solver&descAlignY=58"/>
-</p>
+<!-- Banner -->
 
-<!-- Typing Animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=30&duration=3500&pause=800&center=true&vCenter=true&width=900&color=00E5FF&lines=Java+Full+Stack+Developer;Spring+Boot+Developer;React+%2B+TypeScript;MySQL+Database+Developer;AI+%26+IoT+Explorer;Open+Source+Learner;Always+Building+Something+New+🚀"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:0F2027,50:203A43,100:2C5364&text=Akash%20Magudeeswaran&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Java%20Full%20Stack%20Developer%20|%20Spring%20Boot%20|%20React%20|%20AI%20Explorer&descAlignY=57"/>
 </p>
 
 ---
 
-# 💫 About Me
+<h1 align="center">
+Hi 👋 I'm Akash
+</h1>
 
-```yaml
-Name: Akash
-Role: Java Full Stack Developer
-Education: Final Year B.E. Electronics and Communication Engineering
-Currently Learning:
-  - Spring Boot
-  - React + TypeScript
-  - AI & LLM
-  - Data Structures & Algorithms
-
-Interests:
-  - Web Development
-  - AI Applications
-  - IoT
-  - Open Source
-
-Goal:
-  Secure a Software Development Engineer (SDE) role.
-```
-
----
-
-# 🚀 Tech Stack
+<h3 align="center">
+Java Full Stack Developer | Spring Boot | React | AI Enthusiast
+</h3>
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,react,ts,js,html,css,mysql,git,github,vscode,postman,maven,docker,linux&perline=8"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3500&pause=1000&color=00E5FF&center=true&vCenter=true&width=700&lines=Java+Developer;Spring+Boot+Developer;React+%2B+TypeScript;Building+AI+Applications;Always+Learning+New+Technologies"/>
+
+</p>
+
+---
+## About Me
+
+I'm a final-year Electronics and Communication Engineering student with a strong interest in backend development and full-stack web applications.
+
+Currently focused on:
+
+- Java
+- Spring Boot
+- REST APIs
+- Microservices
+- React & TypeScript
+- MySQL
+- Data Structures & Algorithms
+- System Design
+
+I'm passionate about writing clean, maintainable code and building software that solves real-world problems.
+
+---
+
+## Tech Stack
+
+### Languages
+
+![Java](https://skillicons.dev/icons?i=java)
+
+### Backend
+
+![Spring](https://skillicons.dev/icons?i=spring,maven)
+
+### Frontend
+
+![React](https://skillicons.dev/icons?i=react,ts,js,html,css)
+
+### Database
+
+![MySQL](https://skillicons.dev/icons?i=mysql)
+
+### Tools
+
+![Git](https://skillicons.dev/icons?i=git,github,docker,postman,vscode,linux)
+
+---
+
+## Featured Projects
+
+### MedVault
+
+Healthcare Management Platform
+
+- Authentication
+- Doctor & Patient Portal
+- Appointment Booking
+- Medical Records
+- Spring Boot + React + MySQL
+
+---
+
+### Java DSA
+
+Collection of Data Structures & Algorithms solutions in Java.
+
+Topics include
+
+- Arrays
+- Strings
+- Linked Lists
+- Trees
+- Graphs
+- Dynamic Programming
+
+---
+
+### AI Hospital Assistant
+
+AI-powered chatbot designed to assist patients with healthcare-related queries.
+
+---
+
+## Current Goals
+
+- Master Spring Boot
+- Learn Microservices
+- Improve System Design
+- Contribute to Open Source
+- Solve 500+ LeetCode Problems
+
+---
+
+## GitHub Stats
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Akashmagudeeswaran&show_icons=true&theme=transparent"/>
+
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Akashmagudeeswaran&theme=transparent"/>
 
 </p>
 
 ---
 
-# 📊 GitHub Statistics
+## Most Used Languages
 
 <p align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
-
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akashmagudeeswaran&layout=compact&theme=transparent"/>
 
 </p>
 
 ---
 
-# 📚 Current Focus
+## Let's Connect
 
-- 🌱 Learning **Spring Boot Microservices**
-- 🤖 Exploring **Artificial Intelligence**
-- 💻 Solving **LeetCode Problems Daily**
-- 📦 Building **Full Stack Projects**
-- 🚀 Preparing for **Software Placements**
+LinkedIn
 
----
+www.linkedin.com/in/akash-magudeeswaran-357763336
 
-# 📌 Featured Projects
+Email
 
-| Project | Description |
-|----------|-------------|
-| 🏥 MedVault | AI-powered healthcare management platform |
-| 🤖 AI Hospital Assistant | Intelligent hospital chatbot |
-| 🌐 Portfolio Website | Personal portfolio using React |
-| 📚 Java DSA | Java solutions for coding interview problems |
+akashmagu12@gmail.com
+
+GitHub
+
+github.com/Akashmagudeeswaran
 
 ---
 
-# 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/akash-magudeeswaran-357763336/">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="mailto:akashmagu12@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
-
-<a href="https://github.com/Akashmagudeeswaran">
-<img src="https://skillicons.dev/icons?i=github"/>
-</a>
-
-</p>
-
----
-
-# ✨ Developer Quote
-
-<p align="center">
-
-> **"Code. Learn. Build. Repeat. Every commit is a step toward mastery."**
-
-</p>
-
----
-
-<!-- Animated Footer -->
-
-<p align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=180&color=0:00E5FF,100:7B61FF"/>
-
-</p>
+> "Write code that your future self will thank you for."
