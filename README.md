@@ -113,7 +113,7 @@ AI-powered chatbot designed to assist patients with healthcare-related queries.
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Akashmagudeeswaran&show_icons=true&theme=transparent"/>
+
 
 <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Akashmagudeeswaran&theme=transparent"/>
 
@@ -124,11 +124,8 @@ AI-powered chatbot designed to assist patients with healthcare-related queries.
 ## Most Used Languages
 
 <p align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akashmagudeeswaran&layout=compact&theme=transparent"/>
-
+  <img src="https://skillicons.dev/icons?i=java,spring,maven" />
 </p>
-
 ---
 
 ## Let's Connect
