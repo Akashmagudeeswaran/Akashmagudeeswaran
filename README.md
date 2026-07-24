@@ -72,7 +72,7 @@ Healthcare Management Platform
 
 - Authentication
 - Doctor & Patient Portal
-- Appointment Booking
+- Appointment Booking 
 - Medical Records
 - Spring Boot + React + MySQL 
 
